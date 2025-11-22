@@ -21,3 +21,9 @@ rule_params:
   rot_gain_yaw: 0.9
   rot_gain_roll: 1.0
   transl_gain: 1.0
+
+scale_ref:
+  metric: face_eye_norm   # metrics内のキー
+  atlas_value: 0.22       # アトラス側の基準値（0..1正規化）
+  fudge: 1.05             # 少し大きめに見せたい場合の補正
+
