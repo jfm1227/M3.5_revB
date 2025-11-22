@@ -19,7 +19,7 @@ os.makedirs(FG_DIR, exist_ok=True)
 
 # 1) dummy pose timeline (metrics付き)
 def write_dummy_timeline(path, n_frames=150, fps=25):
-    cmd = f"python scripts/ggenerate_dummy_timeline_with_metrics.py --out {path} --frames {n_frames} --fps {fps}"
+    cmd = f"python scripts/generate_dummy_timeline_with_metrics.py --out {path} --frames {n_frames} --fps {fps}"
     os.system(cmd)
 
 
