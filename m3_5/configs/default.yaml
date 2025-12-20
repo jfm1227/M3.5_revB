@@ -1,6 +1,6 @@
 # default config for M3.5 revB
 canvas:
-  width: 1280
+  width: 720
   height: 720
 
 sync:
